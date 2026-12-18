@@ -1,7 +1,7 @@
 Output: NC Drill Files
 Type  : NC Drill
 From  : Project [Expansor_MEP.PrjPcb]
-   Generated File[Expansor_conn.TXT]
+   Generated File[Expansor_conn-Plated.TXT]
    Generated File[Expansor_conn.LDP]
    Generated File[Expansor_conn.DRR]
 
@@ -9,4 +9,4 @@ From  : Project [Expansor_MEP.PrjPcb]
 Files Generated   : 3
 Documents Printed : 0
 
-Finished Output Generation At 14:14:55 On 8/5/2026
+Finished Output Generation At 23:25:41 On 18/11/2026

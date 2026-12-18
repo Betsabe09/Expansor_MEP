@@ -2,24 +2,43 @@
 FileName = Expansor_conn.GBR
 AutoAperture = True
 *************************************************************
-Generating : Mechanical 13
-      File : Expansor_conn.GM13
+Generating : Top Layer
+      File : Expansor_conn.GTL
 
-    Adding Layer      : Mechanical 13
+    Adding Layer      : Top Layer
 
-
-Used DCodes :
-    D31
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 1
-      File : Expansor_conn.GM1
-
-    Adding Layer      : Mechanical 1
+    Adding Layer      : Multi-Layer
 
 
 Used DCodes :
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+    D28
+*************************************************************
+
+*************************************************************
+Generating : Bottom Layer
+      File : Expansor_conn.GBL
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D20
+    D21
+    D25
+    D26
+    D27
+    D28
+    D29
 *************************************************************
 
 *************************************************************
@@ -157,45 +176,5 @@ Used DCodes :
     D26
     D27
     D29
-*************************************************************
-
-*************************************************************
-Generating : Bottom Layer
-      File : Expansor_conn.GBL
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D20
-    D21
-    D25
-    D26
-    D27
-    D28
-    D29
-*************************************************************
-
-*************************************************************
-Generating : Top Layer
-      File : Expansor_conn.GTL
-
-    Adding Layer      : Top Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D20
-    D21
-    D22
-    D23
-    D24
-    D25
-    D26
-    D27
-    D28
 *************************************************************
 

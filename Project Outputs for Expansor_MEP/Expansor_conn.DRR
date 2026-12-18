@@ -1,9 +1,9 @@
 ----------------------------------------------------------------------------------------------------------------------------------
-NCDrill File Report For: Expansor_conn.PcbDoc   8/5/2026  14:14:55
+NCDrill File Report For: Expansor_conn.PcbDoc   18/11/2026  23:25:41
 ----------------------------------------------------------------------------------------------------------------------------------
 
 Layer Pair : Top Layer to Bottom Layer
-ASCII RoundHoles File : Expansor_conn.TXT
+ASCII Plated RoundHoles File : Expansor_conn-Plated.TXT
 
 Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
 ----------------------------------------------------------------------------------------------------------------------------------

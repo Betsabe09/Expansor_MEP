@@ -1,0 +1,8 @@
+"Designator,""Footprint"",""Center-X(mm)"",""Center-Y(mm)"",""Rotation"",""Comment"",""Layer"""
+"J1,""HDR_F_1X8"",""112,6998"",""112,3442"",""180"",""HDRF8"",""BottomLayer"""
+"J2,""HDR_F_1X6"",""4,0640"",""76,5810"",""270"",""HDRF6"",""BottomLayer"""
+"J3,""HDR_F_1X6"",""4,0640"",""30,6070"",""270"",""HDRF6"",""BottomLayer"""
+"J4,""HDR_F_1X3"",""145,7960"",""77,8510"",""90"",""HDRF3"",""BottomLayer"""
+"J5,""HDR_F_1X3"",""145,7960"",""59,5630"",""90"",""HDRF3"",""BottomLayer"""
+"J6,""HDR_F_1X6"",""4,0640"",""13,9700"",""270"",""HDRF6"",""BottomLayer"""
+"J7,""61203421621"",""68,5800"",""73,4060"",""270"",""CONN_34POS"",""TopLayer"""
